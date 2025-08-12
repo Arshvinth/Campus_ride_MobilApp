@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/exo_2_semibold</item>
+        <item>@font/inter</item>
+        <item>@font/inter_bold</item>
+        <item>@font/inter_medium</item>
+        <item>@font/itim</item>
+        <item>@font/kelly_slab</item>
+        <item>@font/khula_semibold</item>
+        <item>@font/kreon</item>
+        <item>@font/kreon_medium</item>
+        <item>@font/laila_medium</item>
+        <item>@font/lobster_two</item>
+        <item>@font/righteous</item>
+        <item>@font/roboto_medium</item>
+    </array>
+</resources>
